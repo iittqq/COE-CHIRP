@@ -87,6 +87,9 @@ definitions.
   to Baton Rouge, LA, and the site is set in the app. The coordinate label was
   also removed from the Home screenshots.
 - GPS location and camera EXIF metadata from the field photographs.
+- The "Contact HQ" support link in the Settings screen of both apps (it
+  pointed to a domain the project does not own), and with it the mobile app's
+  `url_launcher` dependency.
 
 ### Fixed (documentation)
 
@@ -97,3 +100,5 @@ definitions.
 - `pubspec.yaml` description, `data_visualization/README.md` title, folder
   diagram and typos.
 - Version strings aligned at 1.0.0 (web app was 0.0.0).
+- The Settings screen of both apps showed a hard-coded "v0.0.1". It now
+  shows the real version.

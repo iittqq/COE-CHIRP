@@ -18,7 +18,6 @@ import TuneRoundedIcon from "@mui/icons-material/TuneRounded";
 import ChevronRightRoundedIcon from "@mui/icons-material/ChevronRightRounded";
 import TrackChangesRoundedIcon from "@mui/icons-material/TrackChangesRounded";
 import WarningAmberRoundedIcon from "@mui/icons-material/WarningAmberRounded";
-import SupportAgentRoundedIcon from "@mui/icons-material/SupportAgentRounded";
 import InfoOutlinedIcon from "@mui/icons-material/InfoOutlined";
 import { fetchSonars, type Sonar } from "../utils/sonarRepository";
 import {
@@ -33,7 +32,6 @@ import { clearSession, getSession } from "../utils/auth";
 
 const PRIMARY = "#1E75EC";
 const PROFILE_PHOTO_KEY = "chirp_profile_photo";
-const SUPPORT_EMAIL = "support@chirpsonar.com";
 
 const sectionSx = {
   bgcolor: "#FFFFFF",
@@ -263,29 +261,16 @@ export default function Settings({ onOpenSonarSensors, onLogout }: SettingsProps
 
       <Box sx={{ width: "100%" }}>
         <Typography sx={{ fontSize: 12, fontWeight: 700, color: "#6B7280", letterSpacing: 0.5, pl: 0.5, pb: 1 }}>
-          SUPPORT & INFO
+          INFO
         </Typography>
         <Box sx={sectionSx}>
           <List disablePadding>
-            <ListItemButton
-              sx={{ py: 1.5 }}
-              onClick={() => {
-                window.location.href = `mailto:${SUPPORT_EMAIL}`;
-              }}
-            >
-              <ListItemIcon sx={{ minWidth: 48 }}>
-                <IconBadge Icon={SupportAgentRoundedIcon} />
-              </ListItemIcon>
-              <ListItemText primary="Contact HQ" slotProps={{ primary: { sx: { fontWeight: 600 } } }} />
-              <ChevronRightRoundedIcon sx={{ color: "grey.400" }} />
-            </ListItemButton>
-            <Divider />
             <ListItemButton sx={{ py: 1.5 }} disableRipple>
               <ListItemIcon sx={{ minWidth: 48 }}>
                 <IconBadge Icon={InfoOutlinedIcon} />
               </ListItemIcon>
               <ListItemText primary="App Version" slotProps={{ primary: { sx: { fontWeight: 600 } } }} />
-              <Typography sx={{ color: "grey.500", fontSize: 14 }}>v0.0.1</Typography>
+              <Typography sx={{ color: "grey.500", fontSize: 14 }}>v{__APP_VERSION__}</Typography>
             </ListItemButton>
           </List>
         </Box>

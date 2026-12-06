@@ -1,19 +1,18 @@
 # Citation metadata for this repository (Citation File Format 1.2.0).
-# GitHub shows a "Cite this repository" button from this file, and Zenodo
-# uses it to fill in the archived record. Validate after every edit:
+# GitHub shows a "Cite this repository" button from this file. Releases are
+# uploaded to Zenodo by hand, and its form is filled in from this file (see
+# RELEASING.md, "Uploading to Zenodo"). Validate after every edit:
 #   pip install cffconvert && cffconvert --validate
 #
 # TODO before the first release (see RELEASING.md):
-#   - add ORCID iDs:            orcid: "https://orcid.org/0000-0000-0000-0000"
-#   - add the other authors (form below), with affiliations and ORCIDs
+#   - add each author's ORCID iD: orcid: "https://orcid.org/0000-0000-0000-0000"
 #   - add `license: <SPDX id>` once LSU and the sponsor confirm the license
-#   - set `date-released` and, after Zenodo mints it, `doi` (concept DOI)
+#   - set `date-released` and `doi` (the version DOI reserved on Zenodo
+#     before publishing; RELEASING.md step 1)
 #   - update `repository-code` after the transfer to the organization account
 #
-#   - family-names: <Family name>
-#     given-names: <Given names>
-#     affiliation: Louisiana State University
-#     orcid: "https://orcid.org/<ORCID>"
+# Funding (CPRA) is not part of the CFF format. It is stated in the README
+# "Funding" section and must be added in the Zenodo record's "Funding" field.
 cff-version: 1.2.0
 message: "If you use this software, please cite it using these metadata."
 title: "COE-CHIRP: A software-based CHIRP sonar system to track mudline elevation during dredging"
@@ -23,6 +22,18 @@ authors:
   - family-names: Lee
     given-names: Ikaika
     affiliation: Louisiana State University
+  - family-names: Agrawal
+    given-names: Kevin
+    affiliation: Louisiana State University
+  - family-names: Bahman
+    given-names: Cyrus
+    affiliation: Texas A&M University
+  - family-names: Ozdemir
+    given-names: Celalettin Emre
+    affiliation: Louisiana State University
+  - family-names: Jafari
+    given-names: Navid H.
+    affiliation: Texas A&M University
 abstract: >-
   COE-CHIRP turns a commercial CHIRP sonar into a remotely controlled,
   cloud-connected instrument for tracking mudline elevation in real time

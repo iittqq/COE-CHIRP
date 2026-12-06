@@ -3,12 +3,12 @@ import 'package:flutter/material.dart';
 import 'package:image_picker/image_picker.dart';
 import 'package:path_provider/path_provider.dart';
 import 'package:shared_preferences/shared_preferences.dart';
-import 'package:url_launcher/url_launcher.dart';
 import 'sonar_sensors.dart';
 import '../utils/auth_repository.dart';
 import '../utils/sonar_repository.dart';
 import '../utils/units_repository.dart';
 import '../utils/alert_prefs.dart';
+import '../utils/config.dart';
 
 const _profilePhotoPathPrefsKey = 'chirp_profile_photo_path';
 
@@ -82,16 +82,6 @@ class _SettingsScreenState extends State<SettingsScreen> {
           context,
         ).showSnackBar(SnackBar(content: Text('Could not set photo: $e')));
       }
-    }
-  }
-
-  Future<void> _contactHq() async {
-    final uri = Uri.parse('mailto:support@chirpsonar.com');
-    final launched = await launchUrl(uri);
-    if (!launched && mounted) {
-      ScaffoldMessenger.of(context).showSnackBar(
-        const SnackBar(content: Text('Could not open a mail client.')),
-      );
     }
   }
 
@@ -422,8 +412,8 @@ class _SettingsScreenState extends State<SettingsScreen> {
             ),
             const SizedBox(height: 20),
 
-            // Support & Info
-            _buildSectionHeader('SUPPORT & INFO'),
+            // Info
+            _buildSectionHeader('INFO'),
             Container(
               clipBehavior: Clip.antiAlias,
               decoration: sectionDecoration,
@@ -431,23 +421,6 @@ class _SettingsScreenState extends State<SettingsScreen> {
                 color: Colors.transparent,
                 child: Column(
                   children: [
-                    ListTile(
-                      leading: _buildIconContainer(
-                        Icons.support_agent,
-                        Colors.blue.shade50,
-                        primaryColor,
-                      ),
-                      title: const Text(
-                        'Contact HQ',
-                        style: TextStyle(fontWeight: FontWeight.w600),
-                      ),
-                      trailing: Icon(
-                        Icons.chevron_right,
-                        color: Colors.grey.shade400,
-                      ),
-                      onTap: _contactHq,
-                    ),
-                    const Divider(height: 1),
                     ListTile(
                       leading: _buildIconContainer(
                         Icons.info_outline,
@@ -459,7 +432,7 @@ class _SettingsScreenState extends State<SettingsScreen> {
                         style: TextStyle(fontWeight: FontWeight.w600),
                       ),
                       trailing: Text(
-                        'v0.0.1',
+                        'v$appVersion',
                         style: TextStyle(
                           color: Colors.grey.shade500,
                           fontSize: 14,

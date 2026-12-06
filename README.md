@@ -4,7 +4,7 @@ A software-based CHIRP sonar system for tracking mudline elevation in real time 
 
 > Based on the Master's thesis _"Developing a Software-based CHIRP Sonar System to Track Mudline Elevation During Dredging"_ — Ikaika Lee, Department of Computer Science and Engineering, Louisiana State University, Spring 2026.
 
-<!-- After the first Zenodo release, add the concept-DOI badge here, e.g.
+<!-- Before tagging, add the DOI reserved on Zenodo (RELEASING.md, step 1), e.g.
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.XXXXXXX.svg)](https://doi.org/10.5281/zenodo.XXXXXXX) -->
 
 > [!IMPORTANT]
@@ -100,7 +100,7 @@ COE-CHIRP/
 │                             file shared by the web, mobile and Python tests
 ├── docs/                    Data dictionary (file formats, units, metadata)
 ├── STL files/               3D-printable parts (guiding tube, rubber inner ring, mount beads)
-├── CITATION.cff             Citation metadata (used by GitHub and Zenodo)
+├── CITATION.cff             Citation metadata (GitHub's "Cite" button; source for the Zenodo form)
 ├── CHANGELOG.md             Release notes
 └── RELEASING.md             Checklist for tagging a release and archiving it on Zenodo
 ```
@@ -377,9 +377,15 @@ default copyright ("all rights reserved") and may not be reused, modified or
 redistributed without permission. Third-party images and logos are not
 covered by any future code license; see [`RELEASING.md`](RELEASING.md).
 
-## Acknowledgments
+## Authors
 
-**Special thanks:** Dr. Celalettin Emre Ozdemir, Dr. Navid H Jafari
+- Ikaika Lee, Louisiana State University
+- Kevin Agrawal, Louisiana State University
+- Cyrus Bahman, Texas A&M University
+- Dr. Celalettin Emre Ozdemir, Louisiana State University
+- Dr. Navid H. Jafari, Texas A&M University
 
-<!-- Funding: add the sponsor and award/contract number here and in
-CITATION.cff once confirmed. -->
+## Funding
+
+This work was funded by the Louisiana Coastal Protection and Restoration
+Authority (CPRA).
