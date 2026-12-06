@@ -38,13 +38,23 @@ supervisor, LSU or the sponsor
 - [x] ✅ **Example report (§8.5).** Checked: it is a settling-column test with
   no site name and empty notes. It predates 1.0.0. Regenerate it after
   deploying 1.0.0 so it shows the Processing and Acquisition sections.
+  When you regenerate it, keep it small: the current file is 29 MB, over half
+  of the archive.
 - [x] ✅ **Stray files (§8.6).** Removed, and `.gitignore` updated so they
-  can't come back.
+  can't come back. The FAIR review PDF and the npm lockfile were removed too;
+  pnpm (`pnpm-lock.yaml`) is the only package manager for the web app.
+- [ ] 👤 **Support address.** `support@chirpsonar.com` is hard-coded in
+  `chirp-control-web/src/screens/Settings.tsx` and
+  `chirp_control/lib/screens/settings.dart`. Replace it with an address the
+  project controls, or remove the support link, before it is archived.
 - [ ] 👤 **Git history.** A Zenodo release archives only the tagged snapshot,
-  but the GitHub repository keeps every past commit. The old coordinates,
-  photo EXIF data and logo are still in the history. If they must not stay
-  public on GitHub, rewrite the history (e.g. `git filter-repo`) **before**
-  the transfer and before making the repository more widely known.
+  but the GitHub repository keeps every past commit. Still in the history:
+  the site coordinates (29.7977, −93.3251; first in `3e47b84`),
+  `chirp-control-web/src/assets/CPRA-LOGO.jpg`, the photos with their GPS
+  metadata, and the FAIR review PDF. No credentials or AWS endpoints were
+  found in the history. If these must not stay public on GitHub, rewrite the
+  history (e.g. `git filter-repo`) **before** the transfer and before making
+  the repository more widely known.
 
 ### Metadata
 

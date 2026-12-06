@@ -9,6 +9,7 @@
     "directory": "chirp-control-web"
   },
   "type": "module",
+  "packageManager": "pnpm@12.27.0",
   "scripts": {
     "dev": "vite",
     "build": "tsc -b && vite build",

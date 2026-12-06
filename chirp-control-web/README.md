@@ -120,7 +120,7 @@ actions.
 ## Getting started
 
 ```bash
-pnpm install   # or npm install
+pnpm install   # pnpm-lock.yaml pins the dependency versions
 cp .env.example .env.local   # then fill in your backend endpoints
 pnpm dev       # starts the Vite dev server
 ```

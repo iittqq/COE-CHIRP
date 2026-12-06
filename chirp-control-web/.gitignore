@@ -27,3 +27,7 @@ dist-ssr
 .env
 .env.*
 !.env.example
+
+# pnpm is the package manager (pnpm-lock.yaml); keep npm/yarn lockfiles out
+package-lock.json
+yarn.lock
